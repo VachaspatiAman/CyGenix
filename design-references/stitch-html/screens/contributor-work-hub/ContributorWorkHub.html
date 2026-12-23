@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contributor Work Hub &amp; Portfolio — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-screen flex">
+    <aside class="w-60 shrink-0 min-h-screen bg-soft-beige border-r border-border-beige flex flex-col justify-between p-6 archival-paper-beige">
+      <div class="flex flex-col gap-6">
+        <a href="../auth-welcome/Welcome.html" class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+        <nav aria-label="Contributor Navigation" class="flex flex-col gap-1">
+          <a href="../v2-contributor-dashboard/ContributorDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">dashboard</span><span>Overview</span>
+          </a>
+          <a href="../v2-contributor-opportunity-feed/OpportunityFeed.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">explore</span><span>Opportunity Feed</span>
+          </a>
+          <a href="ContributorWorkHub.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md">
+            <span class="material-symbols-outlined text-[17px] text-primary">assignment_turned_in</span><span>My Work &amp; Portfolio</span>
+          </a>
+          <a href="../shared-disputes-support/DisputesSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">gavel</span><span>Disputes &amp; Files</span>
+          </a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-1">
+        <span class="font-label text-label-md text-deep-espresso">Karthik Iyer</span>
+        <span class="font-body text-body-sm text-muted-brown">Verified Automation Specialist</span>
+      </div>
+    </aside>
+
+    <main class="flex-1 px-10 py-10 max-w-6xl mx-auto flex flex-col gap-8">
+      <header class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-border-beige">
+        <div>
+          <span class="font-label text-label-md text-primary">Contributor Execution &amp; Proof</span>
+          <h1 class="font-display text-display-lg text-deep-espresso">My Work &amp; <span class="italic font-normal">Verified Portfolio</span></h1>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="openModal('portfolio')" class="px-4 py-2.5 rounded bg-card-surface border border-border-beige font-label text-label-md text-deep-espresso">Add Case Study</button>
+          <button type="button" onclick="openModal('submit')" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-md">Submit Deliverable</button>
+        </div>
+      </header>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" onclick="filterWork('all', this)" class="work-tab px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">All Work (5)</button>
+        <button type="button" onclick="filterWork('active', this)" class="work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Active</button>
+        <button type="button" onclick="filterWork('pending', this)" class="work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Pending Submission</button>
+        <button type="button" onclick="filterWork('verification', this)" class="work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Under Verification</button>
+        <button type="button" onclick="filterWork('revision', this)" class="work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Revision Required</button>
+        <button type="button" onclick="filterWork('completed', this)" class="work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Completed</button>
+        <button type="button" onclick="filterWork('rejected', this)" class="work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Rejected</button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Work Items -->
+        <section id="work-list" class="lg:col-span-8 flex flex-col gap-4">
+          <article data-status="verification" class="work-card bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container">Under Verification</span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">₹24,000 Escrow</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Cold-Room Sensor Log Automation</h2>
+            <p class="font-body text-body-sm text-muted-brown">Client: Kaveri Cold Chain · Submitted M2 Training SOP; AI check 98% match.</p>
+            <div class="flex items-center justify-between pt-2 border-t border-border-beige">
+              <span class="font-body text-body-sm text-muted-brown">Updated 2h ago</span>
+              <button type="button" onclick="openModal('ai-result')" class="font-label text-label-md text-primary hover:underline">View AI Verification Result</button>
+            </div>
+          </article>
+
+          <article data-status="pending" class="work-card bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-warm-ivory border border-border-beige text-deep-espresso">Pending Submission</span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">₹18,500 Escrow</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Wholesale Spice Batch QR Traceability</h2>
+            <p class="font-body text-body-sm text-muted-brown">Client: Malwa Traders, Indore · Due in 3 days.</p>
+            <div class="flex items-center justify-between pt-2 border-t border-border-beige">
+              <span class="font-body text-body-sm text-muted-brown">Milestone 1 of 2</span>
+              <button type="button" onclick="openModal('submit')" class="px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Upload Deliverable</button>
+            </div>
+          </article>
+
+          <article data-status="revision" class="work-card bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container">Revision Required</span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">₹14,000 Escrow</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Tally Prime GST Reconciliation Macro</h2>
+            <p class="font-body text-body-sm text-muted-brown">Feedback: Include HSN summary sheet for multi-rate textile invoices.</p>
+            <div class="flex items-center justify-between pt-2 border-t border-border-beige">
+              <span class="font-body text-body-sm text-muted-brown">Requested yesterday</span>
+              <button type="button" onclick="openModal('submit')" class="font-label text-label-md text-primary hover:underline">Upload Revised File</button>
+            </div>
+          </article>
+
+          <article data-status="completed" class="work-card bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">Completed · Paid</span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">₹29,650</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-deep-espresso">GST E-Way Bill Reconciliation</h2>
+            <p class="font-body text-body-sm text-muted-brown">Client: Kaveri Cold Chain · 5.0/5 rating · Verified badge added to portfolio.</p>
+          </article>
+
+          <article data-status="rejected" class="work-card bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-soft-beige text-muted-brown">Rejected</span>
+              <span class="font-metric text-label-md text-muted-brown tabular-nums">₹9,000</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Legacy POS Export Script</h2>
+            <p class="font-body text-body-sm text-muted-brown">Closed due to client hardware upgrade before execution start.</p>
+          </article>
+        </section>
+
+        <!-- Right 4 Cols: Verified Portfolio Summary -->
+        <aside class="lg:col-span-4 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4">
+          <span class="font-label text-label-md text-primary">Verified Work History</span>
+          <h3 class="font-headline text-headline-md text-deep-espresso">Portfolio Ledger</h3>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+              <span class="font-label text-label-sm text-muted-brown">Verified Runs</span>
+              <p class="font-metric text-headline-md text-deep-espresso tabular-nums">18</p>
+            </div>
+            <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+              <span class="font-label text-label-sm text-muted-brown">Avg. Score</span>
+              <p class="font-metric text-headline-md text-deep-espresso tabular-nums">4.92</p>
+            </div>
+          </div>
+          <div id="portfolio-list" class="flex flex-col gap-3 pt-2 border-t border-border-beige">
+            <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+              <p class="font-label text-label-md text-deep-espresso">Cold-Chain Alert Pipeline</p>
+              <p class="font-body text-body-sm text-muted-brown">Reduced spoilage alerts from 4h to 90s.</p>
+            </div>
+            <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+              <p class="font-label text-label-md text-deep-espresso">GST E-Way Reconciliation</p>
+              <p class="font-body text-body-sm text-muted-brown">Automated 1,200 monthly invoices.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="work-modal" class="hidden fixed inset-0 bg-deep-espresso/45 flex items-center justify-center p-6 z-50">
+    <div class="bg-card-surface border border-border-beige rounded-md p-6 max-w-md w-full flex flex-col gap-4">
+      <div class="flex items-start justify-between border-b border-border-beige pb-3">
+        <h3 id="wm-title" class="font-headline text-headline-md text-deep-espresso">Submit Deliverable</h3>
+        <button type="button" onclick="closeModal()" class="text-muted-brown hover:text-deep-espresso"><span class="material-symbols-outlined text-[20px]">close</span></button>
+      </div>
+      <div id="wm-body" class="flex flex-col gap-3"></div>
+      <div class="flex justify-end gap-3 pt-2">
+        <button type="button" onclick="closeModal()" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-md">Close</button>
+        <button id="wm-action" type="button" onclick="confirmModal()" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-md">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let modalMode = 'submit';
+    function filterWork(status, btn) {
+      document.querySelectorAll('.work-tab').forEach(b => {
+        b.className = 'work-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso';
+      });
+      btn.className = 'work-tab px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm';
+      document.querySelectorAll('.work-card').forEach(card => {
+        card.classList.toggle('hidden', status !== 'all' && card.dataset.status !== status);
+      });
+    }
+    function openModal(mode) {
+      modalMode = mode;
+      const title = document.getElementById('wm-title');
+      const body = document.getElementById('wm-body');
+      const btn = document.getElementById('wm-action');
+      btn.classList.remove('hidden');
+      if (mode === 'submit') {
+        title.textContent = 'Upload Deliverable for AI Verification';
+        body.innerHTML = '<label class="font-label text-label-sm text-deep-espresso">Deliverable File (PDF, XLSX, ZIP)</label><input type="file" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><label class="font-label text-label-sm text-deep-espresso">Handover Notes</label><textarea rows="3" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="Summarize test coverage and deployment steps..."></textarea>';
+        btn.textContent = 'Run AI Check & Submit';
+      } else if (mode === 'ai-result') {
+        title.textContent = 'AI Deliverable Verification — 98% Match';
+        body.innerHTML = '<div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-2 font-body text-body-sm"><p class="text-success font-label text-label-md">All 4 acceptance criteria verified</p><p class="text-deep-espresso">• CSV schema matches Tally Prime export</p><p class="text-deep-espresso">• Hindi &amp; English SOP readable and complete</p><p class="text-muted-brown">Awaiting final sign-off from Kaveri Cold Chain.</p></div>';
+        btn.classList.add('hidden');
+      } else {
+        title.textContent = 'Add Verified Case Study';
+        body.innerHTML = '<label class="font-label text-label-sm text-deep-espresso">Project Title</label><input id="cs-title" type="text" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="e.g., Dairy Route Dispatch Sheet"><label class="font-label text-label-sm text-deep-espresso">Outcome Summary</label><textarea id="cs-desc" rows="2" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="Measurable impact..."></textarea>';
+        btn.textContent = 'Save Case Study';
+      }
+      document.getElementById('work-modal').classList.remove('hidden');
+    }
+    function closeModal() { document.getElementById('work-modal').classList.add('hidden'); }
+    function confirmModal() {
+      if (modalMode === 'portfolio') {
+        const t = (document.getElementById('cs-title').value || 'New Case Study').trim();
+        const d = (document.getElementById('cs-desc').value || 'Verified delivery added to portfolio.').trim();
+        const div = document.createElement('div');
+        div.className = 'p-3 rounded bg-warm-ivory border border-border-beige';
+        div.innerHTML = '<p class="font-label text-label-md text-deep-espresso"></p><p class="font-body text-body-sm text-muted-brown"></p>';
+        div.children[0].textContent = t;
+        div.children[1].textContent = d;
+        document.getElementById('portfolio-list').prepend(div);
+      }
+      closeModal();
+    }
+  </script>
+</body>
+</html>

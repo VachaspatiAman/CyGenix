@@ -1,0 +1,3 @@
+"use client";
+import { toast } from "sonner";
+export default function FreelancerSkills(){return <main style={{minHeight:"100vh",display:"grid",placeItems:"center",background:"#fbfaf7",padding:24}}><div style={{width:"min(560px,100%)",background:"#fff",border:"1px solid #ebe5db",borderRadius:12,padding:34}}><h1 style={{fontFamily:"Georgia",fontSize:36}}>Skills &amp; interests</h1><div style={{display:"flex",gap:8,flexWrap:"wrap"}}>{["Figma","React","UI/UX","Copywriting","Automation","Data"].map(s=><button key={s} className="btn-secondary">{s}</button>)}</div><button className="btn-primary" style={{marginTop:20,background:"#87623f"}} onClick={()=>toast.success("Skills saved")}>Continue</button></div></main>}

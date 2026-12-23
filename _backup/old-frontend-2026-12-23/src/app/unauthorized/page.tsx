@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Unauthorized(){return <main style={{minHeight:"100vh",display:"grid",placeItems:"center",textAlign:"center",padding:24}}><div><span className="badge badge-red">403</span><h1>Unauthorized access</h1><p style={{color:"#667085"}}>Switch to the demo account assigned to this route.</p><Link href="/login" className="btn-primary" style={{textDecoration:"none"}}>Switch demo account</Link></div></main>}

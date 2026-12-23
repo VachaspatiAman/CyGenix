@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disputes, Files &amp; Support Center — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-screen flex">
+    <aside class="w-60 shrink-0 min-h-screen bg-soft-beige border-r border-border-beige flex flex-col justify-between p-6 archival-paper-beige">
+      <div class="flex flex-col gap-6">
+        <a href="../auth-welcome/Welcome.html" class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+        <nav aria-label="Shared Support Navigation" class="flex flex-col gap-1">
+          <a href="../v2-business-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">storefront</span><span>Business Portal</span>
+          </a>
+          <a href="../v2-contributor-dashboard/ContributorDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">engineering</span><span>Contributor Portal</span>
+          </a>
+          <a href="../business-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">work_outline</span><span>Active Workspace</span>
+          </a>
+          <a href="DisputesSupport.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md">
+            <span class="material-symbols-outlined text-[17px] text-primary">gavel</span><span>Disputes &amp; Files</span>
+          </a>
+          <a href="../master-index/MasterIndex.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown">apps</span><span>All Screens Index</span>
+          </a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-1">
+        <span class="font-label text-label-md text-deep-espresso">CyGenix Trust Desk</span>
+        <span class="font-body text-body-sm text-muted-brown">SLA: 4 business hours</span>
+      </div>
+    </aside>
+
+    <main class="flex-1 px-10 py-10 max-w-6xl mx-auto flex flex-col gap-8">
+      <header class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-border-beige">
+        <div>
+          <span class="font-label text-label-md text-primary">Resolution, Evidence &amp; Help</span>
+          <h1 class="font-display text-display-lg text-deep-espresso">Disputes, Files &amp; <span class="italic font-normal">Support</span></h1>
+        </div>
+        <button type="button" onclick="openModal('ticket')" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-md">New Support Ticket</button>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 7 Cols: Raise Dispute & Active Dispute Resolution -->
+        <section class="lg:col-span-7 flex flex-col gap-6">
+          <article class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-border-beige pb-3">
+              <div>
+                <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container">Under Mediation</span>
+                <h2 class="font-headline text-headline-md text-deep-espresso mt-2">Case #DSP-2026-108 · Scope Clarification</h2>
+              </div>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">₹14,000 Held</span>
+            </div>
+            <p class="font-body text-body-sm text-muted-brown">Tally Prime GST Reconciliation Macro — Contributor and Business Owner reviewing HSN summary inclusion.</p>
+            <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-2">
+              <span class="font-label text-label-sm text-deep-espresso">Resolution Timeline</span>
+              <p class="font-body text-body-sm text-deep-espresso">1. Dispute opened by Business Owner · 01 Dec 2026</p>
+              <p class="font-body text-body-sm text-deep-espresso">2. Evidence uploaded (2 files) · 02 Dec 2026</p>
+              <p class="font-body text-body-sm text-primary">3. CyGenix Mediator review scheduled · Today, 4:00 PM IST</p>
+            </div>
+          </article>
+
+          <!-- Raise Dispute Form -->
+          <form onsubmit="submitDispute(event)" class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-deep-espresso">Raise a New Dispute</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="dsp-project" class="font-label text-label-sm text-deep-espresso">Project / Escrow ID</label>
+                <select id="dsp-project" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <option>ESC-9482 · Cold-Room Sensor Log Automation</option>
+                  <option>ESC-9104 · Wholesale Spice QR Traceability</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="dsp-reason" class="font-label text-label-sm text-deep-espresso">Dispute Category</label>
+                <select id="dsp-reason" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <option>Deliverable quality mismatch</option>
+                  <option>Missed milestone deadline</option>
+                  <option>Scope creep / unagreed work</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="dsp-notes" class="font-label text-label-sm text-deep-espresso">Statement &amp; Expected Resolution</label>
+              <textarea id="dsp-notes" rows="3" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="Provide clear details and milestone references..."></textarea>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <span id="dsp-feedback" class="font-body text-body-sm text-success hidden">Dispute logged with Trust Desk (#DSP-2026-109).</span>
+              <button type="submit" class="ml-auto px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-md">Submit Dispute</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Right 5 Cols: File Browser & FAQ -->
+        <aside class="lg:col-span-5 flex flex-col gap-6">
+          <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-deep-espresso">Evidence &amp; File Vault</h2>
+              <label class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso cursor-pointer">
+                Upload File
+                <input type="file" class="sr-only" onchange="addVaultFile(this)">
+              </label>
+            </div>
+            <div id="vault-list" class="flex flex-col gap-2.5">
+              <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-primary">description</span>
+                  <div>
+                    <p class="font-label text-label-sm text-deep-espresso">Sensor_Connector_v2.xlsx</p>
+                    <p class="font-body text-body-sm text-muted-brown">1.4 MB · Verified</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-success">verified</span>
+              </div>
+              <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-primary">picture_as_pdf</span>
+                  <div>
+                    <p class="font-label text-label-sm text-deep-espresso">Training_SOP_Hindi_EN.pdf</p>
+                    <p class="font-body text-body-sm text-muted-brown">2.8 MB · Uploaded Today</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-success">verified</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-3">
+            <h2 class="font-headline text-headline-md text-deep-espresso">Frequently Asked Questions</h2>
+            <details class="p-3 rounded bg-warm-ivory border border-border-beige" open>
+              <summary class="font-label text-label-md text-deep-espresso cursor-pointer">How does CyGenix Escrow protect both parties?</summary>
+              <p class="font-body text-body-sm text-muted-brown mt-2">Funds are held in a regulated nodal account and released only after AI verification and Business Owner sign-off, or mediator ruling.</p>
+            </details>
+            <details class="p-3 rounded bg-warm-ivory border border-border-beige">
+              <summary class="font-label text-label-md text-deep-espresso cursor-pointer">How long does dispute mediation take?</summary>
+              <p class="font-body text-body-sm text-muted-brown mt-2">Standard mediation concludes within 48 business hours once both parties upload milestone evidence.</p>
+            </details>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <!-- Support Ticket Modal -->
+  <div id="ticket-modal" class="hidden fixed inset-0 bg-deep-espresso/45 flex items-center justify-center p-6 z-50">
+    <div class="bg-card-surface border border-border-beige rounded-md p-6 max-w-md w-full flex flex-col gap-4">
+      <div class="flex items-start justify-between border-b border-border-beige pb-3">
+        <h3 class="font-headline text-headline-md text-deep-espresso">Create Support Ticket</h3>
+        <button type="button" onclick="closeModal()" class="text-muted-brown hover:text-deep-espresso"><span class="material-symbols-outlined text-[20px]">close</span></button>
+      </div>
+      <label class="font-label text-label-sm text-deep-espresso">Subject</label>
+      <input type="text" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="e.g., GST Invoice correction">
+      <label class="font-label text-label-sm text-deep-espresso">Message</label>
+      <textarea rows="3" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="How can our team help?"></textarea>
+      <div class="flex justify-end gap-3 pt-2">
+        <button type="button" onclick="closeModal()" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-md">Cancel</button>
+        <button type="button" onclick="closeModal()" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-md">Send Ticket</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function submitDispute(e) {
+      e.preventDefault();
+      document.getElementById('dsp-feedback').classList.remove('hidden');
+    }
+    function addVaultFile(input) {
+      if (!input.files || !input.files[0]) return;
+      const file = input.files[0];
+      const item = document.createElement('div');
+      item.className = 'p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between';
+      item.innerHTML = '<div class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px] text-primary">attach_file</span><div><p class="font-label text-label-sm text-deep-espresso"></p><p class="font-body text-body-sm text-muted-brown">Uploaded just now</p></div></div><span class="material-symbols-outlined text-[18px] text-success">check_circle</span>';
+      item.querySelector('p').textContent = file.name;
+      document.getElementById('vault-list').prepend(item);
+    }
+    function openModal() { document.getElementById('ticket-modal').classList.remove('hidden'); }
+    function closeModal() { document.getElementById('ticket-modal').classList.add('hidden'); }
+  </script>
+</body>
+</html>

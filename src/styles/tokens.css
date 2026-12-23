@@ -1,0 +1,54 @@
+:root {
+  /* CyGenix Editorial Enterprise — Stitch Design System Tokens */
+  --cy-warm-ivory: #f5f0e7;
+  --cy-soft-beige: #e9dfd0;
+  --cy-card-surface: #fcfaf6;
+  --cy-surface-high: #dfd3c1;
+  --cy-deep-espresso: #38251b;
+  --cy-muted-brown: #786657;
+  --cy-antique-bronze: #a77b50;
+  --cy-soft-champagne: #d8c3a5;
+  --cy-border-beige: #d9ccba;
+  --cy-muted-sage: #71816a;
+  --cy-muted-amber: #b78a4b;
+
+  --cy-primary: #7d562f;
+  --cy-on-primary: #ffffff;
+  --cy-primary-hover: #623f19;
+  --cy-primary-container: #ffeee1;
+  --cy-on-primary-container: #482905;
+
+  --cy-success: #53634d;
+  --cy-on-success: #ffffff;
+  --cy-success-container: #e5f6da;
+  --cy-on-success-container: #263422;
+
+  --cy-warning: #7d571d;
+  --cy-on-warning: #ffffff;
+  --cy-warning-container: #ffeedc;
+  --cy-on-warning-container: #452b00;
+
+  --cy-error: #9a4436;
+  --cy-on-error: #ffffff;
+  --cy-error-container: #ffedea;
+  --cy-on-error-container: #5d170d;
+
+  /* Typography */
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-inter: "Inter", Arial, sans-serif;
+
+  /* Shapes & Shadows */
+  --cy-radius-sm: 6px;
+  --cy-radius-default: 10px;
+  --cy-radius-md: 12px;
+  --cy-radius-lg: 14px;
+  --cy-radius-xl: 18px;
+  --cy-shadow-whisper: 0 1px 3px rgba(56, 37, 27, 0.04);
+  --cy-shadow-card: 0 4px 16px rgba(56, 37, 27, 0.06);
+  --cy-shadow-popover: 0 12px 32px rgba(56, 37, 27, 0.12);
+
+  /* Motion */
+  --cy-ease-state: 150ms ease-out;
+  --cy-ease-enter: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --cy-ease-exit: 150ms cubic-bezier(0.3, 0, 1, 1);
+}

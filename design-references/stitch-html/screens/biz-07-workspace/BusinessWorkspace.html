@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>31–38. Business Workspace &amp; Deliverables — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Dashboard</a>
+    </header>
+
+    <!-- Left Sidebar -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-screen bg-soft-beige border-r border-border-beige flex-col justify-between p-6 archival-paper-beige">
+      <div class="flex flex-col gap-6">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">dashboard</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-04-template-activation/TemplateActivation.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">bolt</span><span>Activate Solution</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">person_search</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="BusinessWorkspace.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md">
+            <span class="material-symbols-outlined text-[17px] text-primary">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Invoices</span>
+          </a>
+        </nav>
+
+        <div class="pt-4 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post New Requirement</a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2 rounded bg-primary text-on-primary font-label text-label-sm text-center hover:bg-primary-hover">Buy Credits (240 left)</a>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-1">
+        <span class="font-label text-label-md text-deep-espresso">Ananya Kulkarni</span>
+        <span class="font-body text-body-sm text-deep-espresso">Kaveri Cold Chain · Pune</span>
+        <a href="../01-04-login/Login.html" class="font-label text-label-sm text-deep-espresso hover:underline mt-1">Sign Out</a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-4 sm:px-8 lg:px-10 py-6 lg:py-8 max-w-6xl mx-auto w-full flex flex-col gap-6">
+      <!-- 31. Business Workspace Overview -->
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <span class="font-label text-label-sm text-deep-espresso">31–38 · Business Workspace Overview</span>
+          <h1 class="font-display text-display-lg text-deep-espresso">WS-2094 · Tally E-Way &amp; Cold-Room Alerts</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Milestone 2 Ready for Review</span>
+          <span class="px-3 py-1 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Escrow: 144 Credits</span>
+        </div>
+      </div>
+
+      <!-- Completion Banner (38) -->
+      <div id="completion-banner" class="hidden rounded-md bg-success-container border border-success p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[20px] text-on-success-container">verified</span>
+          <span class="font-label text-label-md text-on-success-container">38. Work Completed! Escrow 144 Credits released to Rohan Verma &amp; GST invoice generated.</span>
+        </div>
+        <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-4 py-2 rounded bg-success text-on-success font-label text-label-sm">View Invoice →</a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Left 2/3: 32. Track Work & Deliverables + 34–37. Review, Approve, Revision, Dispute -->
+        <div class="lg:col-span-2 flex flex-col gap-6">
+          <section class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-sm text-deep-espresso">32. Track Work &amp; Milestones</h2>
+              <span class="font-label text-label-sm text-muted-brown">Contributor: Rohan Verma</span>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <!-- Milestone 1 -->
+              <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <span class="font-label text-label-md text-deep-espresso">Milestone 1: Tally Prime XML Bridge</span>
+                  <p class="font-body text-body-sm text-muted-brown">Approved on 02 Dec · 64 Credits released</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Approved</span>
+              </div>
+
+              <!-- Milestone 2 (Submitted for Review) -->
+              <div class="p-4 rounded bg-warm-ivory border-2 border-primary flex flex-col gap-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <span class="font-label text-label-md text-deep-espresso">34. Milestone 2: E-Way JSON &amp; WhatsApp Alert Bot</span>
+                    <p class="font-body text-body-sm text-muted-brown">Submitted 2 hrs ago · 80 Credits in escrow</p>
+                  </div>
+                  <span id="m2-status" class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Pending Your Review</span>
+                </div>
+
+                <div class="bg-card-surface border border-border-beige rounded p-3 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-[18px] text-primary">description</span>
+                    <span class="font-body text-body-sm text-deep-espresso">eway-whatsapp-v2.zip &amp; ColdRoom_SOP.pdf</span>
+                  </div>
+                  <span class="font-label text-label-sm text-primary">Verified Scan</span>
+                </div>
+
+                <!-- 35–37. Action Buttons -->
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <button type="button" onclick="approveWork()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">35. Approve Deliverables</button>
+                  <button type="button" onclick="openModal('revision-modal')" class="px-4 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso hover:bg-soft-beige">36. Request Revision</button>
+                  <button type="button" onclick="openModal('dispute-modal')" class="px-4 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm hover:opacity-90">37. Raise Dispute</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right 1/3: 33. Chat with Contributor -->
+        <aside class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between pb-2 border-b border-border-beige">
+              <h2 class="font-headline text-title-md text-deep-espresso whitespace-nowrap">33. Contributor Chat</h2>
+              <span class="font-label text-label-sm text-success">Online</span>
+            </div>
+
+            <div id="chat-log" class="flex flex-col gap-3 max-h-72 overflow-y-auto pr-1">
+              <div class="bg-warm-ivory border border-border-beige rounded p-3">
+                <span class="font-label text-label-sm text-deep-espresso">Rohan Verma · 10:14 AM</span>
+                <p class="font-body text-body-sm text-deep-espresso mt-0.5">Uploaded Milestone 2 with the 7 PM WhatsApp dispatch digest for all 4 Pune hubs.</p>
+              </div>
+              <div class="bg-primary-container border border-antique-bronze rounded p-3">
+                <span class="font-label text-label-sm text-on-primary-container">You · 10:22 AM</span>
+                <p class="font-body text-body-sm text-on-primary-container mt-0.5">Testing the JSON export on our Chakan hub now—will confirm shortly.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-2 pt-2 border-t border-border-beige">
+            <input id="chat-input" type="text" placeholder="Write a message..." aria-label="Message contributor" class="flex-1 rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <button type="button" onclick="sendMsg()" class="px-3.5 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Send</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <!-- 36. Request Revision Modal -->
+  <div id="revision-modal" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="rev-title">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 id="rev-title" class="font-headline text-headline-sm text-deep-espresso">36. Request Revision</h2>
+      <p class="font-body text-body-sm text-muted-brown">Describe what needs adjustment. Escrow remains safely locked.</p>
+      <textarea id="rev-note" rows="3" class="w-full rounded border border-border-beige bg-warm-ivory p-3 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" placeholder="e.g., Add HSN summary column to the 7 PM WhatsApp PDF..."></textarea>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal('revision-modal')" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Cancel</button>
+        <button type="button" onclick="submitRevision()" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Send Revision Request</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 37. Raise Dispute Modal -->
+  <div id="dispute-modal" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="disp-title">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 id="disp-title" class="font-headline text-headline-sm text-deep-espresso">37. Raise Escrow Dispute</h2>
+      <p class="font-body text-body-sm text-muted-brown">CyGenix mediation team reviews workspace chat &amp; deliverables within 24 hours.</p>
+      <select aria-label="Dispute reason" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <option>Deliverable does not match agreed criteria</option>
+        <option>Missed agreed deadline</option>
+        <option>Unresponsive contributor</option>
+      </select>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal('dispute-modal')" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Cancel</button>
+        <button type="button" onclick="submitDispute()" class="px-4 py-2 rounded bg-error text-on-error font-label text-label-sm">Submit Dispute</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function approveWork() {
+      const badge = document.getElementById('m2-status');
+      badge.textContent = 'Approved & Completed';
+      badge.className = 'px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+      document.getElementById('completion-banner').classList.remove('hidden');
+    }
+    function submitRevision() {
+      const badge = document.getElementById('m2-status');
+      badge.textContent = 'Revision Requested';
+      badge.className = 'px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm';
+      closeModal('revision-modal');
+    }
+    function submitDispute() {
+      const badge = document.getElementById('m2-status');
+      badge.textContent = 'In Mediation';
+      badge.className = 'px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm';
+      closeModal('dispute-modal');
+    }
+    function sendMsg() {
+      const input = document.getElementById('chat-input');
+      if (!input.value.trim()) return;
+      const div = document.createElement('div');
+      div.className = 'bg-primary-container border border-antique-bronze rounded p-3';
+      div.innerHTML = `<span class="font-label text-label-sm text-on-primary-container">You · Just now</span><p class="font-body text-body-sm text-on-primary-container mt-0.5">${input.value}</p>`;
+      document.getElementById('chat-log').appendChild(div);
+      input.value = '';
+    }
+  </script>
+</body>
+</html>

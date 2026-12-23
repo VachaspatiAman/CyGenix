@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — CyGenix Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-border-beige pb-6">
+    <h1 class="font-headline text-headline-lg text-deep-espresso mb-2">Card</h1>
+    <p class="text-body-md text-muted-brown">
+      Contained surfaces on card-surface (#FCFAF6) with crisp 1px border-beige hairlines and 12px rounded corners.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-deep-espresso mb-2">Elevated / Metric</h2>
+    <p class="text-body-sm text-muted-brown mb-6">
+      Use for dashboard KPIs, credit balances, and read-only summary blocks.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-3"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-muted-brown">Available Credits</h3>
+          <span class="material-symbols-outlined text-[20px] text-antique-bronze" aria-hidden="true">toll</span>
+        </header>
+        <div>
+          <p data-design-text-token="metric-lg" class="font-metric text-metric-lg text-deep-espresso tabular-nums">240 Credits</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-brown mt-1">Approx. 12 AI Problem Analyses remaining</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-deep-espresso mb-2">Action</h2>
+    <p class="text-body-sm text-muted-brown mb-6">
+      Use for opportunities, solution templates, and contributor recommendations with explicit action buttons.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col justify-between gap-4"
+      >
+        <header class="flex flex-col gap-1">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Instant Task</span>
+            <span data-design-text-token="metric-md" class="font-metric text-metric-md text-deep-espresso tabular-nums">₹2,400</span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-deep-espresso">GST Invoice Reconciliation Audit</h3>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-brown">Verify 45 supplier GSTIN entries against Q3 purchase register for a Pune manufacturing SME.</p>
+        </div>
+        <footer class="flex items-center justify-between gap-3 pt-3 border-t border-border-beige">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted-brown">Est. 3 hours</span>
+          <button type="button" class="inline-flex items-center justify-center px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Accept Task</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-deep-espresso mb-2">Interactive</h2>
+    <p class="text-body-sm text-muted-brown mb-6">
+      Clickable cards for account-type selection, category tiles, and list navigation.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-card-surface hover:bg-soft-beige border border-border-beige hover:border-antique-bronze rounded-md p-6 flex flex-col gap-2 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-deep-espresso">Business Owner Portal</h3>
+          <span class="material-symbols-outlined text-[20px] text-antique-bronze" aria-hidden="true">arrow_forward</span>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-brown">Analyze operational challenges with AI and connect with verified contributors.</p>
+        </div>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 -->
+      <div
+        role="button"
+        tabindex="0"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-card-surface hover:bg-soft-beige border border-border-beige hover:border-antique-bronze rounded-md p-6 flex flex-col gap-2 cursor-pointer transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-deep-espresso">Contributor Portal</h3>
+          <span class="material-symbols-outlined text-[20px] text-antique-bronze" aria-hidden="true">arrow_forward</span>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted-brown">Discover tasks, earn in INR, and build verified work history automatically.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

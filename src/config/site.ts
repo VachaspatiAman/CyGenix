@@ -1,0 +1,36 @@
+export const SITE_CONFIG = {
+  name: "CyGenix",
+  tagline: "From someone's challenge to someone's opportunity.",
+  apiMode: process.env.NEXT_PUBLIC_API_MODE ?? "mock",
+  apiBaseUrl: process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000/api/v1",
+  demoPassword: "Cygenix123!",
+  demoAccounts: [
+    {
+      role: "BUSINESS" as const,
+      label: "Business Owner",
+      name: "TechNova Solutions",
+      email: "business@cygenix.demo",
+      href: "/business/dashboard",
+      subtitle: "240 Credits · Verified SME",
+    },
+    {
+      role: "FREELANCER" as const,
+      label: "Freelancer / Contributor",
+      name: "Divyansh Rao",
+      email: "freelancer@cygenix.demo",
+      href: "/freelancer/dashboard",
+      subtitle: "260 Credits · Level 2",
+    },
+    {
+      role: "SUPER_ADMIN" as const,
+      label: "Super Admin",
+      name: "CyGenix Platform Admin",
+      email: "admin@cygenix.demo",
+      href: "/admin/dashboard",
+      subtitle: "Platform Operations & Ledger",
+    },
+  ],
+  defaultCreditToInr: 100,
+  minCustomCreditPurchase: 150,
+  minWithdrawalCredits: 10,
+} as const;

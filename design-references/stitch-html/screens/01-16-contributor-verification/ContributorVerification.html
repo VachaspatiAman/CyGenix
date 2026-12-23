@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01.16 Contributor Verification — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <aside class="lg:w-72 shrink-0 bg-soft-beige border-b lg:border-b-0 lg:border-r border-border-beige p-8 flex flex-col justify-between gap-6 archival-paper-beige">
+      <div class="flex flex-col gap-6">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+        <div>
+          <span class="font-label text-label-sm text-primary">Contributor Onboarding</span>
+          <h2 class="font-headline text-headline-md text-deep-espresso mt-1">4-Step Profile</h2>
+        </div>
+        <ol class="flex flex-col gap-3">
+          <li class="flex items-center gap-2.5 font-body text-body-sm text-deep-espresso">
+            <span class="w-6 h-6 rounded-full bg-success text-on-primary flex items-center justify-center text-label-sm">✓</span>
+            <span>01.13 Personal Details</span>
+          </li>
+          <li class="flex items-center gap-2.5 font-body text-body-sm text-deep-espresso">
+            <span class="w-6 h-6 rounded-full bg-success text-on-primary flex items-center justify-center text-label-sm">✓</span>
+            <span>01.14 Skills &amp; Interests</span>
+          </li>
+          <li class="flex items-center gap-2.5 font-body text-body-sm text-deep-espresso">
+            <span class="w-6 h-6 rounded-full bg-success text-on-primary flex items-center justify-center text-label-sm">✓</span>
+            <span>01.15 Availability &amp; Location</span>
+          </li>
+          <li class="flex items-center gap-2.5 font-label text-label-md text-deep-espresso">
+            <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-sm">4</span>
+            <span>01.16 Contributor Verification</span>
+          </li>
+        </ol>
+      </div>
+      <a href="../01-15-availability-location/AvailabilityLocation.html" class="font-label text-label-sm text-primary hover:underline">← Back to Step 3</a>
+    </aside>
+
+    <main class="flex-1 max-w-3xl w-full mx-auto px-8 py-10 flex flex-col gap-6">
+      <header class="border-b border-border-beige pb-4 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="font-label text-label-md text-deep-espresso">01.16 · Step 4 of 4</span>
+          <h1 class="font-display text-display-lg text-deep-espresso">Contributor <span class="italic font-normal">Verification</span></h1>
+        </div>
+        <span id="cv-badge" class="font-label text-label-sm px-3 py-1 rounded-full bg-warning-container text-on-warning-container">Pending KYC</span>
+      </header>
+
+      <div class="bg-card-surface border border-border-beige rounded-md p-8 flex flex-col gap-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="cv-pan" class="font-label text-label-sm text-deep-espresso">PAN Number <span class="text-error">*</span></label>
+            <input id="cv-pan" type="text" value="ABCPI4829K" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2.5 text-body-sm font-metric focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="cv-upi" class="font-label text-label-sm text-deep-espresso">Payout UPI ID <span class="text-error">*</span></label>
+            <input id="cv-upi" type="text" value="karthik.iyer@okhdfcbank" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2.5 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-deep-espresso">Identity &amp; Academic Documents</span>
+            <label class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso cursor-pointer">
+              Upload ID
+              <input type="file" class="sr-only" onchange="addKyc(this)">
+            </label>
+          </div>
+          <div id="cv-docs" class="flex flex-col gap-2.5">
+            <div class="p-3.5 rounded bg-warm-ivory border border-border-beige flex items-center justify-between">
+              <div>
+                <p class="font-label text-label-sm text-deep-espresso">PAN_Karthik_Iyer.pdf</p>
+                <p class="font-body text-body-sm text-muted-brown">Government ID · Encrypted</p>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-success">verified_user</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="cv-success" class="hidden p-4 rounded bg-success-container text-on-success-container font-body text-body-sm">
+          Contributor KYC submitted! Once verified, you can accept instant tasks and receive INR payouts.
+        </div>
+
+        <div class="flex items-center justify-between pt-4 border-t border-border-beige">
+          <a href="../01-15-availability-location/AvailabilityLocation.html" class="px-4 py-2.5 rounded bg-warm-ivory border border-border-beige font-label text-label-md text-deep-espresso">Back</a>
+          <button type="button" onclick="submitKyc()" class="px-6 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-md transition-colors">Submit KYC &amp; Finish</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function addKyc(inp) {
+      if (!inp.files || !inp.files[0]) return;
+      const d = document.createElement('div');
+      d.className = 'p-3.5 rounded bg-warm-ivory border border-border-beige flex items-center justify-between';
+      d.innerHTML = '<div><p class="font-label text-label-sm text-deep-espresso"></p><p class="font-body text-body-sm text-muted-brown">Uploaded just now</p></div><span class="material-symbols-outlined text-[18px] text-success">verified_user</span>';
+      d.querySelector('p').textContent = inp.files[0].name;
+      document.getElementById('cv-docs').appendChild(d);
+    }
+    function submitKyc() {
+      const b = document.getElementById('cv-badge');
+      b.textContent = 'Submitted · Under Review';
+      b.className = 'font-label text-label-sm px-3 py-1 rounded-full bg-success-container text-on-success-container';
+      document.getElementById('cv-success').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>

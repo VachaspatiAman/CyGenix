@@ -1,0 +1,5 @@
+"use client";
+import Link from "next/link";
+import { useState } from "react";
+import { toast } from "sonner";
+export default function ForgotPassword(){const [sent,setSent]=useState(false);return <main style={{minHeight:"100vh",display:"grid",placeItems:"center",padding:24}}><div className="surface" style={{width:"min(420px,100%)",padding:32}}><Link href="/" style={{textDecoration:"none",fontWeight:900,color:"#17372a"}}>cygenix.</Link><h1>Reset password</h1>{sent?<div><span className="badge badge-green">Demo email sent</span><p style={{color:"#667085",lineHeight:1.6}}>Use the reset demo flow. No real email was sent.</p><Link href="/login" className="btn-primary" style={{textDecoration:"none"}}>Back to login</Link></div>:<><p style={{color:"#667085"}}>Enter a demo email address.</p><input className="input" placeholder="you@example.com"/><button className="btn-primary" style={{width:"100%",marginTop:12}} onClick={()=>{setSent(true);toast.success("Demo reset link created")}}>Send reset link</button></>}</div></main>}

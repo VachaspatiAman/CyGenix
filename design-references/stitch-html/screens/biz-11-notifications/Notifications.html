@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11. Notifications &amp; Activity — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Dashboard</a>
+    </header>
+
+    <!-- Left Sidebar -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-screen bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="Notifications.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">Buy Credits<br>(240 left)</a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="../../images/avatar_technova.jpg" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-4 sm:px-8 py-6 max-w-6xl mx-auto w-full flex flex-col gap-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <span class="font-label text-label-sm text-deep-espresso">Activity &amp; Alerts</span>
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Notifications Center</h1>
+        </div>
+        <div class="flex gap-2">
+          <button type="button" onclick="markAllRead()" class="px-4 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso hover:bg-soft-beige">Mark all as read</button>
+          <button type="button" onclick="document.getElementById('notif-prefs-modal').classList.remove('hidden')" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Alert Preferences</button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap gap-2">
+        <button type="button" onclick="filterNotifs('all', this)" class="nt-tab px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">All (4)</button>
+        <button type="button" onclick="filterNotifs('apps', this)" class="nt-tab px-4 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Applications</button>
+        <button type="button" onclick="filterNotifs('work', this)" class="nt-tab px-4 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Workspaces</button>
+        <button type="button" onclick="filterNotifs('pay', this)" class="nt-tab px-4 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Payments</button>
+      </div>
+
+      <!-- Notifications List -->
+      <section class="bg-card-surface border border-border-beige rounded-md divide-y divide-border-beige">
+        <div data-cat="apps" class="nt-row p-5 flex flex-wrap items-center justify-between gap-4 bg-primary-container/30">
+          <div class="flex items-center gap-3.5">
+            <span class="w-10 h-10 rounded-full bg-success text-on-success flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]">check</span>
+            </span>
+            <div>
+              <p class="font-label text-label-md text-deep-espresso">Requirement Published — Web Development Project</p>
+              <p class="font-body text-body-sm text-muted-brown">Your listing #REQ-4812 is live and matched with 12 verified contributors · 2h ago</p>
+            </div>
+          </div>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">View Listing</a>
+        </div>
+
+        <div data-cat="apps" class="nt-row p-5 flex flex-wrap items-center justify-between gap-4 bg-primary-container/30">
+          <div class="flex items-center gap-3.5">
+            <span class="w-10 h-10 rounded-full bg-deep-espresso text-warm-ivory flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]">group</span>
+            </span>
+            <div>
+              <p class="font-label text-label-md text-deep-espresso">New Application Received from Sarah Tech Solutions</p>
+              <p class="font-body text-body-sm text-muted-brown">93% AI match score · Quote 450 Credits · 3h ago</p>
+            </div>
+          </div>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Review Applicant</a>
+        </div>
+
+        <div data-cat="work" class="nt-row p-5 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <span class="w-10 h-10 rounded-full bg-success text-on-success flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]">task_alt</span>
+            </span>
+            <div>
+              <p class="font-label text-label-md text-deep-espresso">Work Completed — Logo Design Task</p>
+              <p class="font-body text-body-sm text-muted-brown">Final brand kit approved and archived · 5h ago</p>
+            </div>
+          </div>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Open Workspace</a>
+        </div>
+
+        <div data-cat="pay" class="nt-row p-5 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[18px]">monetization_on</span></span>
+            <div>
+              <p class="font-label text-label-md text-deep-espresso">Payment Received — 85 Credits for Project #CYG-1024</p>
+              <p class="font-body text-body-sm text-muted-brown">GST Invoice #INV-2026-884 ready for download · 1 day ago</p>
+            </div>
+          </div>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">View Invoice</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Alert Preferences Modal -->
+  <div id="notif-prefs-modal" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="np-title">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 id="np-title" class="font-headline text-headline-sm text-deep-espresso">Notification Preferences</h2>
+      <label class="flex items-center justify-between gap-3 font-body text-body-sm text-deep-espresso">
+        <span>WhatsApp alerts for new contributor applications</span>
+        <input type="checkbox" checked class="rounded border-border-beige text-primary focus:ring-primary">
+      </label>
+      <label class="flex items-center justify-between gap-3 font-body text-body-sm text-deep-espresso">
+        <span>Email digest for milestone submissions</span>
+        <input type="checkbox" checked class="rounded border-border-beige text-primary focus:ring-primary">
+      </label>
+      <label class="flex items-center justify-between gap-3 font-body text-body-sm text-deep-espresso">
+        <span>Low credit balance warning (&lt; 50 credits)</span>
+        <input type="checkbox" checked class="rounded border-border-beige text-primary focus:ring-primary">
+      </label>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" onclick="document.getElementById('notif-prefs-modal').classList.add('hidden')" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save Preferences</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function filterNotifs(cat, btn) {
+      document.querySelectorAll('.nt-tab').forEach(b => {
+        b.className = 'nt-tab px-4 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso';
+      });
+      btn.className = 'nt-tab px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm';
+      document.querySelectorAll('.nt-row').forEach(r => {
+        r.classList.toggle('hidden', cat !== 'all' && r.dataset.cat !== cat);
+      });
+    }
+    function markAllRead() {
+      document.querySelectorAll('.nt-row').forEach(r => r.classList.remove('bg-primary-container/30'));
+    }
+  </script>
+</body>
+</html>

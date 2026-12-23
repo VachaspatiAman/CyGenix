@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03e. Template Preview Modal — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <!-- Full 03d Templates Gallery Background + Dimmed Scrim + Centered Modal -->
+  <div class="relative min-h-screen w-full">
+    <!-- Background: 03d. Templates Gallery (Editorial Masonry) -->
+    <div aria-hidden="true" class="min-h-screen flex flex-col lg:flex-row pointer-events-none select-none">
+      <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </div>
+        <span class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Subcategories</span>
+      </header>
+
+      <aside class="hidden lg:flex w-64 shrink-0 min-h-screen bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige">
+        <div class="flex flex-col gap-5">
+          <div class="flex items-center gap-3 px-1">
+            <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+            <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">home</span><span>Dashboard Overview</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">psychology</span><span>AI Problem Analysis</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm"><span class="material-symbols-outlined text-[17px] text-primary">category</span><span>Explore Categories</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">bolt</span><span>Instant Connect</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">post_add</span><span>Post Requirement</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">assignment</span><span>My Requirements</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">work_outline</span><span>My Workspace</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">payments</span><span>Credits &amp; Billing</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">reviews</span><span>Reviews &amp; Feedback</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">notifications</span><span>Notifications</span></div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">settings</span><span>Settings &amp; Support</span></div>
+          </div>
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+            <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+            <div class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center">+ Post a Requirement</div>
+            <div class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center">Instant Connect</div>
+            <div class="px-3 py-2.5 rounded bg-primary text-on-primary font-label text-label-sm text-center leading-tight">Buy Credits<br>(240 left)</div>
+          </div>
+        </div>
+        <div class="pt-3 border-t border-border-beige">
+          <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+            <img src="../../images/avatar_technova.jpg" alt="" class="w-9 h-9 rounded-full object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+              <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="flex-1 min-w-0 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-6">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+            <div class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-muted-brown">Search for solutions, contributors or categories...</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="h-9 px-3.5 rounded-full bg-card-surface border border-border-beige inline-flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+              <span class="font-label text-label-sm text-muted-brown">Credits</span>
+            </div>
+            <div class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso">
+              <span class="material-symbols-outlined text-[19px]">notifications</span>
+            </div>
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-1.5 font-label text-label-sm text-deep-espresso"><span>Explore Categories</span><span>/</span><span>Sales</span><span>/</span><span>Solution Gallery</span></div>
+            <p class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Curated Solution Gallery</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm">All</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Sales</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Finance</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Operations</span>
+          </div>
+        </div>
+
+        <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+          <div class="break-inside-avoid rounded-md bg-card-surface border border-border-beige overflow-hidden">
+            <img src="../../images/tpl_upi_checkout.jpg" alt="" class="w-full aspect-[3/4] object-cover">
+            <div class="px-4 py-3 flex items-center justify-between gap-2"><span class="font-headline text-title-sm text-deep-espresso truncate">1-Page UPI Checkout &amp; Audit</span><span class="font-body text-label-sm text-muted-brown">Priya Sharma</span></div>
+          </div>
+          <div class="break-inside-avoid rounded-md bg-card-surface border border-border-beige overflow-hidden">
+            <img src="../../images/tpl_whatsapp_bot.jpg" alt="" class="w-full aspect-[4/3] object-cover">
+            <div class="px-4 py-3 flex items-center justify-between gap-2"><span class="font-headline text-title-sm text-deep-espresso truncate">WhatsApp Dealer Reorder Bot</span><span class="font-body text-label-sm text-muted-brown">Arjun Kapoor</span></div>
+          </div>
+          <div class="break-inside-avoid rounded-md bg-card-surface border border-border-beige overflow-hidden">
+            <img src="../../images/tpl_quote_engine.jpg" alt="" class="w-full aspect-square object-cover">
+            <div class="px-4 py-3 flex items-center justify-between gap-2"><span class="font-headline text-title-sm text-deep-espresso truncate">15-Min GST Quote Engine</span><span class="font-body text-label-sm text-muted-brown">Rohan Verma</span></div>
+          </div>
+          <div class="break-inside-avoid rounded-md bg-card-surface border border-border-beige overflow-hidden">
+            <img src="../../images/tpl_cold_chain.jpg" alt="" class="w-full aspect-[3/4] object-cover">
+            <div class="px-4 py-3 flex items-center justify-between gap-2"><span class="font-headline text-title-sm text-deep-espresso truncate">Cold-Room Telemetry &amp; SOP</span><span class="font-body text-label-sm text-muted-brown">Meera Iyer</span></div>
+          </div>
+          <div class="break-inside-avoid rounded-md bg-card-surface border border-border-beige overflow-hidden">
+            <img src="../../images/tpl_b2b_portal.jpg" alt="" class="w-full aspect-[4/3] object-cover">
+            <div class="px-4 py-3 flex items-center justify-between gap-2"><span class="font-headline text-title-sm text-deep-espresso truncate">B2B Wholesale Order Portal</span><span class="font-body text-label-sm text-muted-brown">Sarah Tech</span></div>
+          </div>
+          <div class="break-inside-avoid rounded-md bg-card-surface border border-border-beige overflow-hidden">
+            <img src="../../images/tpl_tally_sync.jpg" alt="" class="w-full aspect-square object-cover">
+            <div class="px-4 py-3 flex items-center justify-between gap-2"><span class="font-headline text-title-sm text-deep-espresso truncate">GST E-Way &amp; GSTR-2B Sync</span><span class="font-body text-label-sm text-muted-brown">Rohan Verma</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dimmed Scrim + Center-Aligned Template Preview Modal Overlay -->
+    <div class="absolute inset-0 z-20 bg-deep-espresso/55 flex items-start lg:items-center justify-center p-4 sm:p-6 lg:p-10">
+      <!-- Center-Aligned Template Preview Modal -->
+      <div role="dialog" aria-modal="true" aria-labelledby="modal-tpl-title" class="relative w-full max-w-5xl rounded-md bg-warm-ivory border border-antique-bronze shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+      <!-- Left Main Preview Area -->
+      <div class="lg:col-span-7 xl:col-span-8 bg-soft-beige/70 p-4 sm:p-6 flex flex-col justify-between gap-4">
+        <div class="flex items-center justify-between gap-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">
+            <span class="material-symbols-outlined text-[15px] text-antique-bronze">visibility</span>
+            <span id="modal-delivery">Ready Template · 5-Day Delivery</span>
+          </div>
+          <span class="font-label text-label-sm text-deep-espresso hidden sm:inline">Interactive Preview</span>
+        </div>
+
+        <!-- Large Clear Template Visual -->
+        <div class="relative rounded-md overflow-hidden bg-card-surface border border-border-beige flex items-center justify-center">
+          <img id="modal-tpl-img" src="../../images/tpl_upi_checkout.jpg" alt="1-Page UPI Checkout & Audit preview" class="w-full max-h-[460px] object-cover">
+        </div>
+
+        <!-- Quick Switcher Thumbnails -->
+        <div class="flex items-center gap-2.5 overflow-x-auto pb-1">
+          <button type="button" onclick="switchTemplate(0, this)" class="tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border-2 border-primary">
+            <img src="../../images/tpl_upi_checkout.jpg" alt="UPI Checkout" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(1, this)" class="tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige opacity-75 hover:opacity-100">
+            <img src="../../images/tpl_whatsapp_bot.jpg" alt="WhatsApp Bot" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(2, this)" class="tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige opacity-75 hover:opacity-100">
+            <img src="../../images/tpl_quote_engine.jpg" alt="Quote Engine" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(3, this)" class="tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige opacity-75 hover:opacity-100">
+            <img src="../../images/tpl_cold_chain.jpg" alt="Cold-Room Telemetry" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(4, this)" class="tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige opacity-75 hover:opacity-100">
+            <img src="../../images/tpl_b2b_portal.jpg" alt="B2B Wholesale Portal" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(5, this)" class="tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige opacity-75 hover:opacity-100">
+            <img src="../../images/tpl_tally_sync.jpg" alt="GST E-Way Sync" class="w-full h-full object-cover">
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Sidebar Info & Action Pane -->
+      <aside class="lg:col-span-5 xl:col-span-4 bg-warm-ivory border-t lg:border-t-0 lg:border-l border-border-beige p-5 sm:p-6 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <!-- Category Pill + Close Button -->
+          <div class="flex items-center justify-between gap-2">
+            <span id="modal-cat" class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">Sales · Conversion</span>
+            <a href="../biz-03d-templates-gallery/TemplatesGallery.html" aria-label="Close template preview" class="w-8 h-8 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </a>
+          </div>
+
+          <!-- Title & Description -->
+          <div class="flex flex-col gap-2">
+            <h1 id="modal-tpl-title" class="font-headline text-title-md text-deep-espresso">1-Page UPI Checkout &amp; Audit</h1>
+            <p id="modal-tpl-desc" class="font-body text-body-sm text-muted-brown text-pretty">Streamlines multi-step B2B &amp; D2C buyer forms into a single high-converting UPI + GSTIN checkout with verified trust signals.</p>
+          </div>
+
+          <!-- Required Credits & Fixed Price -->
+          <div class="rounded-md bg-card-surface border border-border-beige p-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[20px] text-antique-bronze">monetization_on</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-muted-brown">Required Credits</span>
+                <span id="modal-credits" class="font-metric text-title-md text-deep-espresso tabular-nums">30 Credits</span>
+              </div>
+            </div>
+            <div class="text-right">
+              <span class="font-label text-label-sm text-muted-brown block">Escrow Fixed</span>
+              <span id="modal-price" class="font-metric text-title-sm text-deep-espresso tabular-nums">165 Credits</span>
+            </div>
+          </div>
+
+          <!-- Included Scope -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-deep-espresso">What's Included</span>
+            <ul class="space-y-1.5 font-body text-label-sm text-deep-espresso">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+                <span id="modal-inc-1">Mobile &amp; web checkout UX teardown</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+                <span id="modal-inc-2">Instant UPI intent &amp; GSTIN validation</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+                <span id="modal-inc-3">Milestone escrow protection included</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Creator Profile Card -->
+          <div class="rounded-md bg-card-surface border border-border-beige p-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <img id="modal-avatar" src="../../images/avatar_priya.jpg" alt="Priya Sharma" class="w-10 h-10 rounded-full object-cover shrink-0 border border-border-beige">
+              <div class="min-w-0">
+                <div class="flex items-center gap-1">
+                  <p id="modal-creator" class="font-label text-label-md text-deep-espresso truncate">Priya Sharma</p>
+                  <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                </div>
+                <p id="modal-role" class="font-body text-label-sm text-muted-brown truncate">Full Stack &amp; CRO · 4.9 ★ (120)</p>
+              </div>
+            </div>
+            <a href="../biz-05-instant-connect/InstantConnect.html" class="font-label text-label-sm text-primary hover:underline shrink-0">Profile</a>
+          </div>
+        </div>
+
+        <!-- Prominent Action Buttons -->
+        <div class="flex flex-col gap-2.5 pt-3 border-t border-border-beige">
+          <a href="../biz-04-template-activation/TemplateActivation.html" class="w-full px-4 py-3 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-md text-center inline-flex items-center justify-center gap-2 transition-colors">
+            <span class="material-symbols-outlined text-[18px]">bolt</span>
+            <span>Use This Template</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="w-full px-4 py-2.5 rounded bg-card-surface border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm text-center inline-flex items-center justify-center gap-2 transition-colors">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">tune</span>
+            <span>Customize Template</span>
+          </a>
+        </div>
+      </aside>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const templates = [
+      {
+        title: "1-Page UPI Checkout & Audit",
+        desc: "Streamlines multi-step B2B & D2C buyer forms into a single high-converting UPI + GSTIN checkout with verified trust signals.",
+        cat: "Sales · Conversion",
+        delivery: "Ready Template · 5-Day Delivery",
+        credits: "30 Credits",
+        price: "165 Credits",
+        img: "../../images/tpl_upi_checkout.jpg",
+        creator: "Priya Sharma",
+        role: "Full Stack & CRO · 4.9 ★ (120)",
+        inc1: "Mobile & web checkout UX teardown",
+        inc2: "Instant UPI intent & GSTIN validation",
+        inc3: "Milestone escrow protection included"
+      },
+      {
+        title: "WhatsApp Dealer Reorder Bot",
+        desc: "Automated 15-minute follow-up sequence with instant quote PDFs, 2-tap dealer reorder menus, and UPI payment links.",
+        cat: "Sales · Automation",
+        delivery: "Ready Template · 4-Day Delivery",
+        credits: "25 Credits",
+        price: "140 Credits",
+        img: "../../images/tpl_whatsapp_bot.jpg",
+        creator: "Arjun Kapoor",
+        role: "WhatsApp API Architect · 4.8 ★ (84)",
+        inc1: "15-min drop-off recovery trigger",
+        inc2: "2-tap regional dealer reorder menu",
+        inc3: "Automated GST invoice PDF dispatch"
+      },
+      {
+        title: "15-Min GST Quote Engine",
+        desc: "Unified lead pipeline tracker with auto-generated branded GST quotations synced directly to Tally Prime.",
+        cat: "Sales · CRM & Tally",
+        delivery: "Expert Setup · 6-Day Delivery",
+        credits: "35 Credits",
+        price: "195 Credits",
+        img: "../../images/tpl_quote_engine.jpg",
+        creator: "Rohan Verma",
+        role: "CRM & Tally Specialist · 4.9 ★ (96)",
+        inc1: "Deal stage & rep SLA alerts",
+        inc2: "Branded PDF quotation generator",
+        inc3: "Direct Tally Prime SKU sync"
+      },
+      {
+        title: "Cold-Room Telemetry & SOP",
+        desc: "Real-time temperature & humidity threshold alerts with digital shift handover logs for cold-chain warehouses.",
+        cat: "Operations · IoT",
+        delivery: "Expert Setup · 6-Day Delivery",
+        credits: "40 Credits",
+        price: "240 Credits",
+        img: "../../images/tpl_cold_chain.jpg",
+        creator: "Meera Iyer",
+        role: "IoT & Cold-Chain Ops · 4.9 ★ (62)",
+        inc1: "24/7 sensor threshold SMS/WhatsApp alerts",
+        inc2: "Digital shift & compliance audit logs",
+        inc3: "Energy consumption trend dashboard"
+      },
+      {
+        title: "B2B Wholesale Order Portal",
+        desc: "Private tiered-pricing catalog for regional distributors with MOQ rules, credit-limit checks, and repeat order lists.",
+        cat: "Sales · B2B Portal",
+        delivery: "Custom Build · 10-Day Delivery",
+        credits: "45 Credits",
+        price: "320 Credits",
+        img: "../../images/tpl_b2b_portal.jpg",
+        creator: "Sarah Tech Solutions",
+        role: "Enterprise Web Studio · 4.8 ★ (110)",
+        inc1: "Distributor tier & MOQ pricing rules",
+        inc2: "Net-30 credit limit & ledger view",
+        inc3: "1-click CSV & bulk cart upload"
+      },
+      {
+        title: "GST E-Way & GSTR-2B Sync",
+        desc: "Automated daily reconciliation between Tally Prime ledgers, E-Way bills, and GSTR-2B supplier filings.",
+        cat: "Finance · Compliance",
+        delivery: "Ready Template · 4-Day Delivery",
+        credits: "30 Credits",
+        price: "165 Credits",
+        img: "../../images/tpl_tally_sync.jpg",
+        creator: "Rohan Verma",
+        role: "GST & FinOps Architect · 4.9 ★ (96)",
+        inc1: "Automated GSTR-2B mismatch flags",
+        inc2: "E-Way bill expiry & status tracker",
+        inc3: "CA-ready monthly export pack"
+      }
+    ];
+
+    function switchTemplate(idx, btn) {
+      const t = templates[idx];
+      document.getElementById('modal-tpl-title').textContent = t.title;
+      document.getElementById('modal-tpl-desc').textContent = t.desc;
+      document.getElementById('modal-cat').textContent = t.cat;
+      document.getElementById('modal-delivery').textContent = t.delivery;
+      document.getElementById('modal-credits').textContent = t.credits;
+      document.getElementById('modal-price').textContent = t.price;
+      const img = document.getElementById('modal-tpl-img');
+      img.src = t.img;
+      img.alt = t.title + ' preview';
+      document.getElementById('modal-creator').textContent = t.creator;
+      document.getElementById('modal-role').textContent = t.role;
+      document.getElementById('modal-inc-1').textContent = t.inc1;
+      document.getElementById('modal-inc-2').textContent = t.inc2;
+      document.getElementById('modal-inc-3').textContent = t.inc3;
+      document.querySelectorAll('.tpl-thumb').forEach(b => {
+        b.className = 'tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige opacity-75 hover:opacity-100';
+      });
+      btn.className = 'tpl-thumb shrink-0 w-16 h-12 rounded overflow-hidden border-2 border-primary';
+    }
+  </script>
+</body>
+</html>

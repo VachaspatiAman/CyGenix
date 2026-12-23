@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>08. My Templates — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper { background-color: #F5F0E7; background-image: linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)), url("../../uploads/image-5a5fd2.png"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+    .archival-paper-beige { background-color: #E9DFD0; background-image: linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)), url("../../uploads/image-5a5fd2.png"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2"><span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span><span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span></a>
+      <button type="button" onclick="document.getElementById('sb').classList.toggle('hidden')" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Menu</button>
+    </header>
+
+    <aside id="sb" class="hidden lg:flex w-64 shrink-0 min-h-screen lg:sticky lg:top-0 lg:self-start bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div><span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span><span class="font-label text-label-sm text-deep-espresso">Talent Portal</span></div>
+        </a>
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">home</span><span>Home</span></a>
+          <a href="../user-03-analytics/FreelancerAnalyticsDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">analytics</span><span>Dashboard</span></a>
+          <a href="../user-04-explore-opportunities/ExploreOpportunities.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">explore</span><span>Explore Opportunities</span></a>
+          <a href="../user-05-my-applications/MyApplications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">fact_check</span><span>My Applications</span></a>
+          <a href="../user-06-my-work/MyWork.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">work_outline</span><span>My Work</span></a>
+          <a href="../user-07-my-portfolio/MyPortfolio.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">collections_bookmark</span><span>My Portfolio</span></a>
+          <a href="MyTemplates.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm"><span class="material-symbols-outlined text-[17px] text-primary">layers</span><span>My Templates</span></a>
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">account_balance_wallet</span><span>Earnings &amp; Wallet</span></a>
+          <a href="../user-10-my-profile/MyProfile.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">person</span><span>My Profile</span></a>
+          <a href="../user-11-notifications/UserNotifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">notifications</span><span>Notifications</span></a>
+          <a href="../user-12-settings-support/UserSettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">settings</span><span>Settings &amp; Support</span></a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-2.5">
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="../../images/avatar_arjun.jpg" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1"><p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p><p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p></div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="px-4 sm:px-8 py-5 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-deep-espresso">My Templates</h1>
+          <p class="font-body text-body-sm text-deep-espresso">Reusable solution blueprints, published UI kits, and saved starter templates.</p>
+        </div>
+        <button type="button" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">+ Publish Template</button>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-8 py-6 max-w-7xl mx-auto w-full flex flex-col gap-6">
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+          <article class="bg-card-surface border border-antique-bronze rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <img src="../../images/tpl_b2b_portal.jpg" alt="B2B Ordering Portal Kit" class="w-full h-40 object-cover border-b border-border-beige">
+              <div class="p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Published</span><span class="font-metric text-label-sm text-primary tabular-nums">24 Activations</span></div>
+                <h2 class="font-headline text-headline-sm text-deep-espresso">B2B Ordering Portal UI Kit</h2>
+                <p class="font-body text-body-sm text-muted-brown">Editorial Tailwind + Figma kit with GST invoice table and credit checkout.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3 border-t border-border-beige flex items-center justify-between font-label text-label-sm">
+              <span class="text-deep-espresso tabular-nums">Royalty: 18 Credits/use</span>
+              <button type="button" class="text-primary hover:underline">Manage</button>
+            </div>
+          </article>
+
+          <article class="bg-card-surface border border-border-beige rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <img src="../../images/tpl_upi_checkout.jpg" alt="UPI & Credit Checkout" class="w-full h-40 object-cover border-b border-border-beige">
+              <div class="p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Published</span><span class="font-metric text-label-sm text-primary tabular-nums">15 Activations</span></div>
+                <h2 class="font-headline text-headline-sm text-deep-espresso">UPI &amp; Credit Checkout Flow</h2>
+                <p class="font-body text-body-sm text-muted-brown">Mobile-first payment verification drawer with instant receipt PDF state.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3 border-t border-border-beige flex items-center justify-between font-label text-label-sm">
+              <span class="text-deep-espresso tabular-nums">Royalty: 12 Credits/use</span>
+              <button type="button" class="text-primary hover:underline">Manage</button>
+            </div>
+          </article>
+
+          <article class="bg-card-surface border border-border-beige rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+            <div>
+              <img src="../../images/tpl_whatsapp_bot.jpg" alt="WhatsApp Dispatch Bot" class="w-full h-40 object-cover border-b border-border-beige">
+              <div class="p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between"><span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Draft</span><span class="font-label text-label-sm text-muted-brown">Saved</span></div>
+                <h2 class="font-headline text-headline-sm text-deep-espresso">WhatsApp Order Alert Flows</h2>
+                <p class="font-body text-body-sm text-muted-brown">Bilingual message templates and webhook status cards for logistics SMEs.</p>
+              </div>
+            </div>
+            <div class="px-5 py-3 border-t border-border-beige flex items-center justify-between font-label text-label-sm">
+              <span class="text-muted-brown">Ready for QA</span>
+              <button type="button" class="text-primary hover:underline">Submit</button>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

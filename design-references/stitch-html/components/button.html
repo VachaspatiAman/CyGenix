@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button — CyGenix Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-border-beige pb-6">
+    <h1 class="font-headline text-headline-lg text-deep-espresso mb-2">Button</h1>
+    <p class="text-body-md text-muted-brown">
+      Primary, secondary, tertiary, icon, and destructive action triggers for CyGenix workflows.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-deep-espresso mb-2">Primary</h2>
+    <p class="text-body-sm text-muted-brown mb-6">
+      Use once per focal area for the highest-priority workflow step (e.g., Analyze Problem, Accept Task, Withdraw Funds).
+    </p>
+    <div class="flex flex-wrap items-center gap-6 bg-card-surface border border-border-beige rounded-md p-6">
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-muted-brown">Default</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze focus-visible:ring-offset-2 focus-visible:ring-offset-warm-ivory"
+        >
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Analyze Problem</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-muted-brown">Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-soft-beige text-muted-brown border border-border-beige cursor-not-allowed opacity-70"
+        >
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Analyze Problem</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-deep-espresso mb-2">Secondary &amp; Tertiary</h2>
+    <p class="text-body-sm text-muted-brown mb-6">
+      Pair Secondary with Primary for alternative paths; use Tertiary for quiet inline actions and cancel links.
+    </p>
+    <div class="flex flex-wrap items-center gap-6 bg-card-surface border border-border-beige rounded-md p-6">
+      <!-- COMPONENT: button-secondary -->
+      <button
+        data-component-id="button-secondary"
+        data-component-type="button"
+        data-component-variant="secondary"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-card-surface hover:bg-soft-beige text-deep-espresso border border-border-beige transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze"
+      >
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Categories</span>
+      </button>
+
+      <!-- COMPONENT: button-tertiary -->
+      <button
+        data-component-id="button-tertiary"
+        data-component-type="button"
+        data-component-variant="tertiary"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded hover:bg-soft-beige text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze"
+      >
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">View Details</span>
+      </button>
+
+      <!-- COMPONENT: button-destructive -->
+      <button
+        data-component-id="button-destructive"
+        data-component-type="button"
+        data-component-variant="destructive"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-error hover:bg-on-error-container text-on-error transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-error"
+      >
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Cancel Contract</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-deep-espresso mb-2">Icon &amp; With-Icon</h2>
+    <p class="text-body-sm text-muted-brown mb-6">
+      Use With-Icon when a leading glyph clarifies the action; use Icon-only for compact utility controls with aria-label.
+    </p>
+    <div class="flex flex-wrap items-center gap-6 bg-card-surface border border-border-beige rounded-md p-6">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze"
+      >
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bolt</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Instant Connect</span>
+      </button>
+
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Notifications"
+        class="inline-flex items-center justify-center w-10 h-10 rounded bg-card-surface hover:bg-soft-beige text-deep-espresso border border-border-beige transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-antique-bronze"
+      >
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>

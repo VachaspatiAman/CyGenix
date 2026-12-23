@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contributor Dashboard — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("../../uploads/image-5a5fd2.png");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="relative overflow-hidden min-h-screen flex flex-col">
+    <!-- Subtle Laurel & Classical Compass Margin Sketches -->
+    <svg class="pointer-events-none select-none absolute inset-0 w-full h-full opacity-[0.10]" viewBox="0 0 1440 1024" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M24 128 V96 H56 M1416 128 V96 H1384 M24 968 V1000 H56 M1416 968 V1000 H1384" stroke="#786657" stroke-width="1" stroke-linecap="round"/>
+      <path d="M40 880 C70 815, 118 768, 175 732" stroke="#786657" stroke-width="1" stroke-linecap="round"/>
+      <path d="M84 812 C66 798, 60 780, 68 768 C84 774, 92 792, 84 812 Z" stroke="#A77B50" stroke-width="0.9"/>
+      <path d="M116 774 C138 764, 158 770, 166 784 C148 792, 128 788, 116 774 Z" stroke="#786657" stroke-width="0.9"/>
+      <circle cx="1350" cy="180" r="110" stroke="#A77B50" stroke-width="0.8" stroke-dasharray="3 4"/>
+    </svg>
+    <!-- Top Community Header -->
+    <header class="relative z-10 border-b border-border-beige bg-warm-ivory/90">
+      <div class="max-w-6xl mx-auto px-10 h-20 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-8">
+          <a href="../auth-welcome/Welcome.html" class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+          </a>
+          <nav aria-label="Contributor Portal Navigation" class="hidden md:flex items-center gap-1">
+            <a href="ContributorDashboard.html" aria-current="page" class="px-3.5 py-2 rounded bg-soft-beige text-deep-espresso">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Studio</span>
+            </a>
+            <a href="../v2-contributor-opportunity-feed/OpportunityFeed.html" class="px-3.5 py-2 rounded hover:bg-soft-beige text-deep-espresso transition-colors duration-state-change">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Opportunity Feed</span>
+            </a>
+            <a href="../v2-contributor-dashboard/ContributorDashboard.html?open=my-work" class="px-3.5 py-2 rounded hover:bg-soft-beige text-deep-espresso transition-colors duration-state-change">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Active Work</span>
+            </a>
+            <a href="../v2-contributor-dashboard/ContributorDashboard.html?open=work-history" class="px-3.5 py-2 rounded hover:bg-soft-beige text-deep-espresso transition-colors duration-state-change">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Work History</span>
+            </a>
+            <a href="../v2-contributor-dashboard/ContributorDashboard.html?open=wallet" class="px-3.5 py-2 rounded hover:bg-soft-beige text-deep-espresso transition-colors duration-state-change">
+              <span data-design-text-token="body-md" class="font-body text-body-md">Wallet</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <span data-design-text-token="label-md" class="font-metric text-label-md px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso tabular-nums">₹48,250 Available</span>
+          <a href="../v2-contributor-dashboard/ContributorDashboard.html" title="Merit Hub" class="w-9 h-9 rounded-full bg-soft-beige border border-border-beige flex items-center justify-center font-headline text-title-sm text-deep-espresso">RD</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1 max-w-6xl w-full mx-auto px-10 py-10 flex flex-col gap-10">
+      <!-- Expressive Editorial Hero Banner -->
+      <section class="bg-soft-beige border border-border-beige rounded-md p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center archival-paper-beige">
+        <div class="lg:col-span-8 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">Rohan Deshmukh · Pune</span>
+            <span class="text-border-beige">·</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container border border-border-beige">KYC Verified</span>
+          </div>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-deep-espresso text-balance">
+            Your verified work <span class="italic font-normal">is your portfolio.</span>
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-deep-espresso max-w-prose">
+            14 completed tasks automatically recorded on CyGenix. Pick up an Instant Task today or apply for a long-term contract.
+          </p>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end">
+          <a href="../v2-contributor-opportunity-feed/OpportunityFeed.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary hover:bg-primary-hover text-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Opportunity Feed</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Asymmetric 8/4 Split: Earnings & Active Work (8) + Deep Espresso Merit & Progress (4) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 8 Cols -->
+        <div class="lg:col-span-8 flex flex-col gap-8">
+          <!-- Earnings Studio -->
+          <section class="bg-card-surface border border-border-beige rounded-md p-7 flex flex-col gap-6">
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-border-beige pb-5">
+              <div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-muted-brown">Wallet Balance (UPI Ready)</span>
+                <div class="flex items-center gap-3 mt-1">
+                  <span data-design-text-token="display-lg" class="font-metric text-display-lg text-deep-espresso tabular-nums">₹48,250</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-success">+₹14,200 this month</span>
+                </div>
+              </div>
+              <a href="../v2-contributor-dashboard/ContributorDashboard.html?open=wallet" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-5 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Withdraw to UPI</span>
+              </a>
+            </div>
+
+            <svg viewBox="0 0 540 130" class="w-full h-32" role="img" aria-label="6-month earnings bar chart">
+              <line x1="0" y1="104" x2="540" y2="104" stroke="#D9CCBA" stroke-width="1"/>
+              <rect x="24" y="56" width="44" height="48" rx="3" fill="#D8C3A5"/>
+              <text x="46" y="122" text-anchor="middle" fill="#786657" font-family="Inter, sans-serif" font-size="11">Oct</text>
+              <rect x="112" y="42" width="44" height="62" rx="3" fill="#D8C3A5"/>
+              <text x="134" y="122" text-anchor="middle" fill="#786657" font-family="Inter, sans-serif" font-size="11">Nov</text>
+              <rect x="200" y="30" width="44" height="74" rx="3" fill="#A77B50"/>
+              <text x="222" y="122" text-anchor="middle" fill="#786657" font-family="Inter, sans-serif" font-size="11">Dec</text>
+              <rect x="288" y="36" width="44" height="68" rx="3" fill="#A77B50"/>
+              <text x="310" y="122" text-anchor="middle" fill="#786657" font-family="Inter, sans-serif" font-size="11">Jan</text>
+              <rect x="376" y="18" width="44" height="86" rx="3" fill="#7D562F"/>
+              <text x="398" y="122" text-anchor="middle" fill="#38251B" font-family="Inter, sans-serif" font-size="11" font-weight="600">Feb</text>
+              <rect x="464" y="10" width="44" height="94" rx="3" fill="#71816A"/>
+              <text x="486" y="122" text-anchor="middle" fill="#38251B" font-family="Inter, sans-serif" font-size="11" font-weight="600">Mar</text>
+            </svg>
+          </section>
+
+          <!-- Opportunity Highlights -->
+          <section class="flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-border-beige pb-2">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-deep-espresso">Opportunity Highlights</h2>
+              <a href="../v2-contributor-opportunity-feed/OpportunityFeed.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">View all 24</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <article class="bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Instant Task · 3 hrs</span>
+                    <span data-design-text-token="metric-md" class="font-metric text-metric-md text-deep-espresso tabular-nums">₹2,400</span>
+                  </div>
+                  <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-deep-espresso mt-2">GST Invoice Reconciliation</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-brown mt-1">Sahyadri Precision Works · Direct accept</p>
+                </div>
+                <a href="../v2-contributor-opportunity-feed/OpportunityFeed.html" class="self-start px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Accept Task</span>
+                </a>
+              </article>
+
+              <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Contractual · 6 mos</span>
+                    <span data-design-text-token="metric-md" class="font-metric text-metric-md text-deep-espresso tabular-nums">₹32,000/mo</span>
+                  </div>
+                  <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-deep-espresso mt-2">Monthly Tally Coordinator</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted-brown mt-1">Malwa Textiles · 96% history match</p>
+                </div>
+                <a href="../v2-contributor-opportunity-feed/OpportunityFeed.html" class="self-start px-4 py-2 rounded bg-warm-ivory hover:bg-soft-beige border border-border-beige text-deep-espresso transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Review Agreement</span>
+                </a>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right 4 Cols: Deep Espresso Personal Progress & Auto-Recorded Work History -->
+        <aside class="lg:col-span-4 bg-deep-espresso text-warm-ivory rounded-md p-7 flex flex-col gap-6">
+          <div class="flex flex-col gap-1 border-b border-muted-brown pb-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-champagne">Personal Progress</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-warm-ivory">Verified Record</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-soft-beige">14 verified tasks · 4.9 ★ rating · ₹1,92,400 earned FY26</p>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-soft-champagne">Recent Work History</span>
+            <div class="flex flex-col gap-3 border-l border-muted-brown pl-4">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-champagne">Manual Review · ₹3,200</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory">GST E-Way Bill Audit</p>
+              </div>
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-champagne">Verified · ₹5,800</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory">Q2 TDS Return Audit</p>
+              </div>
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-champagne">Verified · ₹12,000</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory">120-SKU Tally Inventory Sheet</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-muted-brown flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-champagne">Next Milestone</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-ivory">Complete 1 more verified task to unlock Priority Instant Connect invites.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
