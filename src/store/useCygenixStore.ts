@@ -1085,6 +1085,7 @@ export const useCygenixStore = create<CygenixStore>()(
     {
       name: "cygenix-demo-store-v1",
       storage: createJSONStorage(() => localStorage),
+      skipHydration: true,
       partialize: (state) => ({
         session: state.session,
         businesses: state.businesses,

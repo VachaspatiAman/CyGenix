@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Toaster } from "sonner";
+import { StoreHydration } from "@/components/StoreHydration";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -28,6 +29,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full bg-warm-ivory text-deep-espresso font-body archival-paper">
+        <StoreHydration />
         {children}
         <Toaster
           position="top-right"
