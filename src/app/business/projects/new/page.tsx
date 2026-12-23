@@ -171,7 +171,7 @@ export default function PostRequirementPage() {
             <span className="text-[12px] text-muted-brown">
               Available Wallet Balance: <strong className="text-deep-espresso tabular-nums">{activeBiz.availableCredits} Credits</strong>
             </span>
-            <div className="flex gap-2.5">
+            <div className="flex flex-wrap gap-2.5">
               <Button variant="outline" onClick={() => submitWithStatus("draft")}>
                 Save as Draft
               </Button>

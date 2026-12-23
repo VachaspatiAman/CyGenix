@@ -29,7 +29,7 @@ export default function WelcomeLandingPage() {
           <div className="flex items-center gap-3">
             <Link
               href="/login"
-              className="px-4 py-2 rounded-[10px] bg-warm-ivory border border-border-beige hover:border-primary text-[12px] font-semibold text-deep-espresso transition-colors"
+              className="hidden sm:inline-flex px-4 py-2 rounded-[10px] bg-warm-ivory border border-border-beige hover:border-primary text-[12px] font-semibold text-deep-espresso transition-colors"
             >
               Log In
             </Link>

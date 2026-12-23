@@ -104,7 +104,7 @@ export default function BusinessContractWorkspacePage() {
             <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-brown">
               <span>Target Date: {formatDate(m.dueDate)}</span>
               {m.status !== "approved" && (
-                <div className="flex gap-2">
+                <div className="flex flex-wrap gap-2">
                   <Button size="sm" variant="outline" onClick={() => setRevMilestone(m.id)}>
                     Request Revision
                   </Button>
